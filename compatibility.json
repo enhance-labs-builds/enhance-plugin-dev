@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "channel": "development",
-  "pluginVersion": "1.0.39-dev.sha-d6fc0292f9c0.64cccfba3e41",
+  "pluginVersion": "1.0.39-dev.sha-0b92b0898220.09ad5e0d272f",
   "hosts": {
     "claude-code": {
       "minimum": "2.1.143",

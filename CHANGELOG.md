@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.39-dev.sha-ba389a74a383.bd64631c7d8d
+## 1.0.39-dev.sha-c8d86f870c11.34c42dc07619
 
 - Use the focused canvas MCP profile for discovery, scoped reads, HTML edits, rendering and feedback.
 - Bundle four canvas workflows with conflict recovery and visual verification.

@@ -21,7 +21,7 @@ Create or change editable screens on an Enhance canvas, look at what you made, a
 
 ## Start by looking
 
-Read the canvas outline first: its screens, their widths, and what the person has selected.
+Read the canvas outline first: its screens, their widths, and what the person has selected. On a large canvas, read the outline and then only the screens you need. An outline that goes inside screens it has not read gives no total, and gives no child count for a screen whose layers it has not read; read that screen to see inside it. Reading every layer is possible, but it arrives in pieces and is slow, so do it only when you need every layer.
 
 A change to an existing screen keeps that screen's look. A new screen on a canvas that holds a product's screens follows those screens first: their fonts, sizes, colours, spacing and corner radii. The rules for the look below are for a screen with no product to follow.
 

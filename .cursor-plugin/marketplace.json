@@ -5,7 +5,7 @@
     "email": "support@enhance3.karunalabs.ai"
   },
   "metadata": {
-    "version": "1.0.39-dev.sha-47df6783544f.41ae3c136395",
+    "version": "1.0.39-dev.sha-9c6ad2bf2ef2.9883539dc865",
     "description": "Design, edit, review and publish interactive product canvases with your agent."
   },
   "plugins": [
@@ -13,7 +13,7 @@
       "name": "enhance-dev",
       "source": "plugins/enhance-dev",
       "description": "Design, edit, review and publish interactive product canvases with your agent.",
-      "version": "1.0.39-dev.sha-47df6783544f.41ae3c136395"
+      "version": "1.0.39-dev.sha-9c6ad2bf2ef2.9883539dc865"
     }
   ]
 }

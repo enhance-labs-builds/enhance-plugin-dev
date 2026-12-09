@@ -11,6 +11,7 @@ Create or change editable screens on an Enhance canvas, look at what you made, a
 
 - `canvas_create` with a `title` makes a canvas and answers with its id and its link.
 - The description of `canvas_read` shows how to read what a canvas holds: its outline, or one screen as HTML.
+- The description of `canvas_search_layers` shows how to find a layer by its name. When you know the name of a layer, search by the name first, then read that layer's screen. Pass `next` back as `after` until it is null, also when an answer holds no match. A part of a long name is enough; do not send a whole paragraph. The first layer above a match is its screen, and a match with nothing above it is a screen itself. If a read of that screen says it is absent, the canvas does not show the match.
 - The description of `canvas_insert_html` shows how to add a screen as HTML, with an example. Read it before the first insert.
 - Give a new top-level screen `"placement": {"kind": "auto"}` so Enhance puts it in free space, unless the person gave coordinates. Place the next screen of a sequence with `{"kind": "near", "anchorNodeId": "<the previous screen's id from its answer>", "side": "right"}`.
 - The description of `canvas_edit` shows how to change text, styles, names and order on layers that are already there, and copy a layer, many in one call. Use it for any change to existing work.

@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "b494415aaf4c493da3cdc112abdcfaf33be5ca5c",
+  "sourceCommit": "c705f70273d551fbdca0eb1588bc4e74b259226f",
   "channel": "development",
   "catalogue": "enhance-dev",
-  "pluginVersion": "1.0.39-dev.sha-b494415aaf4c.3ade3aa6bd9b",
+  "pluginVersion": "1.0.39-dev.sha-c705f70273d5.3004f8a1ea25",
   "runtimePackage": "@enhance-eng/enhance-dev",
-  "runtimeVersion": "0.1.41-dev.sha-b494415aaf4c",
-  "runtimeDigest": "5ea3ce983aeb506fee9554b347852e90b62c9717778e4d7e95c53dcc1128f85f",
-  "reviewableDigest": "3ade3aa6bd9b5d0f840b94fb4b451563bbf9055b08291d5528955c4784499f85",
-  "packageDigest": "4ad5e9fe49d60d4508b2c6dab2067487c455511c2fbbe8abd9e0c26ffb35a807",
+  "runtimeVersion": "0.1.41-dev.sha-c705f70273d5",
+  "runtimeDigest": "d239458a10cf516b1cc9ef9201df6da13c28c1272fdda7000c959ce9fcdff1ef",
+  "reviewableDigest": "3004f8a1ea2548e411834aa035d602129a8b4730af648e611debfacfda7ebd2f",
+  "packageDigest": "f65730fb9d7fe3226382ff40ec8d7c8e4fcb53ae0a577b6482c233f7669fd0e7",
   "desktop": {
     "artifact": "enhance.mcpb",
-    "sha256": "ac84d5032209bacfb181a79e9e06e0254a550539a316debae5090cd63b018891",
-    "bytes": 834139
+    "sha256": "bae8ee46727a3576f492ae75df365e01884ccb4375e1451fc47cfa1a6f76880f",
+    "bytes": 834145
   },
-  "runtimeSpecifier": "@enhance-eng/enhance-dev@0.1.41-dev.sha-b494415aaf4c",
+  "runtimeSpecifier": "@enhance-eng/enhance-dev@0.1.41-dev.sha-c705f70273d5",
   "runtimeBinary": "enhance-dev-mcp",
   "mcpServerName": "enhance-dev"
 }

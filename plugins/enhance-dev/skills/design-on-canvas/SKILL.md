@@ -17,7 +17,7 @@ Create or change editable screens on an Enhance canvas, look at what you made, a
 - The description of `canvas_edit` shows how to change text, styles, names and order on layers that are already there, and copy a layer, many in one call. Use it for any change to existing work.
 - The description of `canvas_update_html` shows how to rebuild the inside of a layer. Use it only when the structure itself changes.
 - The description of `asset_import` shows how to bring in an image or a font.
-- The description of `canvas_render` shows how to get a picture of a screen.
+- The description of `canvas_render` shows how to get a picture of a screen. A picture of more than 5,000 layers on a very large canvas waits its turn and can take minutes: follow it with the same client token instead of asking again.
 - The description of `canvas_finish_working` shows how to say that you have finished, so your mark leaves the canvas.
 
 ## Start by looking

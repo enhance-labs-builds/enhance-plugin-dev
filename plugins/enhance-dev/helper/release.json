@@ -1,7 +1,7 @@
 {
   "name": "enhance-dev",
   "marketplace": "enhance-dev",
-  "version": "1.0.39-dev.sha-207f3d34c64c.7edb78b702dc",
+  "version": "1.0.39-dev.sha-c7544b3b5f35.058b4b8f182d",
   "catalogue": "https://raw.githubusercontent.com/enhance-labs-builds/enhance-plugin-dev/main/.claude-plugin/marketplace.json",
   "capture": {
     "integrity": "sha384-yCbA0AGly9kX6IIFgqXwdo3cX35bFDttqIuVsUbl2cBK7/Do96lxJwF3hIaEgONj",

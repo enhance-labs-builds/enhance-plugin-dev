@@ -1,10 +1,10 @@
 {
   "name": "enhance-dev",
   "marketplace": "enhance-dev",
-  "version": "1.0.39-dev.sha-c7544b3b5f35.058b4b8f182d",
+  "version": "1.0.39-dev.sha-305892d47ef2.26297376ecba",
   "catalogue": "https://raw.githubusercontent.com/enhance-labs-builds/enhance-plugin-dev/main/.claude-plugin/marketplace.json",
   "capture": {
-    "integrity": "sha384-yCbA0AGly9kX6IIFgqXwdo3cX35bFDttqIuVsUbl2cBK7/Do96lxJwF3hIaEgONj",
+    "integrity": "sha384-K+9sxOSb77Fnlqy60a3PSrbB73iEIpsxjeeStRqRipgZJmWHwYHNr/R21Q3aXt49",
     "loader": "(async(u,i,m,d)=>{const s=document.createElement(\"script\");s.integrity=i;s.crossOrigin=\"anonymous\";s.src=u+\"?v=\"+encodeURIComponent(i);try{await new Promise((ok,no)=>{s.onload=ok;s.onerror=no;document.head.append(s)});if(!Object.hasOwn(s,\"enhanceCapture\")||typeof s.enhanceCapture!==\"function\")throw Error()}catch{throw Error(\"CLIENT_UPDATE_REQUIRED. Script blocked or changed. \"+m+\" Retry with a fresh snippet on a permitted page.\")}finally{s.remove()}return s.enhanceCapture(d)})"
   }
 }

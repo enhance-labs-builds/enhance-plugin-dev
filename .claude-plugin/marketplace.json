@@ -10,7 +10,7 @@
       "name": "enhance-dev",
       "source": "./plugins/enhance-dev",
       "description": "Design, edit, review and publish interactive product canvases with your agent.",
-      "version": "1.0.39-dev.sha-9011e166bc48.58884e651ded"
+      "version": "1.0.39-dev.sha-9e530371a6d1.e41b308b1500"
     }
   ]
 }

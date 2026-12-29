@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "enhance-dev",
-  "version": "1.0.39-dev.sha-9c9d44ffe5b7.52b7e0b53f34",
+  "version": "1.0.39-dev.sha-c90f82bec6d4.7a6431f7dd98",
   "description": "Design, edit, review and publish interactive product canvases with your agent.",
   "author": {
     "name": "Enhance",

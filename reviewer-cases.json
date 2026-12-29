@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "pluginVersion": "1.0.39-dev.sha-fba8fbba20f8.f145422a451c",
+  "pluginVersion": "1.0.39-dev.sha-8951e5b28612.f6ce0b45e4aa",
   "remoteStarterPrompts": [
     "Open and summarize my populated Enhance example canvas.",
     "Inspect and render this Enhance canvas.",
